@@ -1,0 +1,335 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dumka Engineering College Institutional & Financial Knowledge Base",
+  "description": "Comprehensive structured JSON representation of institutional metadata, academic programs, exact 2024 fee schedules, payment gateways, admissions, campus facilities, and placement statistics for Dumka Engineering College.",
+  "last_updated": "2026-07",
+  "institution": {
+    "canonical_name": "Dumka Engineering College",
+    "alternate_names": [
+      "Techno India Dumka",
+      "Govt. Engineering College Dumka",
+      "DEC Dumka"
+    ],
+    "establishment_year": 2014,
+    "institution_type": "Public-Private Partnership (PPP) / Government Aided",
+    "operating_body": "Techno India Group (in partnership with the Government of Jharkhand)",
+    "aishe_code": "C-51374",
+    "official_website": "https://www.dumkaengg.edu.in/",
+    "affiliations_and_approvals": {
+      "current_university": "Jharkhand University of Technology (JUT), Ranchi",
+      "former_university": "Sido Kanhu Murmu University (SKMU), Dumka (Until 2017)",
+      "regulatory_approvals": [
+        "All India Council for Technical Education (AICTE)",
+        "National Board of Accreditation (NBA)",
+        "National Assessment and Accreditation Council (NAAC)"
+      ]
+    },
+    "leadership": {
+      "principal": "Dr. Ganesh Shankar",
+      "chairman": "Prof. Gautam Roy Chowdhury"
+    }
+  },
+  "contact_details": {
+    "physical_address": {
+      "address_line": "Near Govt. Polytechnic College, Shiv Pahar / Sonwadangal",
+      "city": "Dumka",
+      "state": "Jharkhand",
+      "pincode": "814101",
+      "country": "India"
+    },
+    "geolocation": {
+      "latitude": 24.2848,
+      "longitude": 87.2638
+    },
+    "connectivity": {
+      "nearest_railway_station_km": 0.5,
+      "nearest_bus_stand_km": 2.0,
+      "distance_to_state_capital_ranchi_km": 260
+    },
+    "phone_numbers": [
+      "+91-8757908666",
+      "+91-7631144107",
+      "+91-7004737070",
+      "+91-6205774430",
+      "+91-9733706319",
+      "+91-8294462500"
+    ],
+    "email_addresses": [
+      "gecd.principal@gmail.com",
+      "coordinatortigjh@gmail.com",
+      "info@dumkaengg.edu.in"
+    ]
+  },
+  "academic_programs": {
+    "undergraduate_btech": {
+      "duration_years": 4,
+      "total_semesters": 8,
+      "study_mode": "Full-Time / Regular",
+      "total_annual_intake_seats": 300,
+      "specializations": [
+        {
+          "course_name": "Civil Engineering",
+          "department_code": "CE",
+          "intake_capacity": 60
+        },
+        {
+          "course_name": "Computer Science & Engineering",
+          "department_code": "CSE",
+          "intake_capacity": 60
+        },
+        {
+          "course_name": "Electrical Engineering",
+          "department_code": "EE",
+          "intake_capacity": 60
+        },
+        {
+          "course_name": "Electronics & Communication Engineering",
+          "department_code": "ECE",
+          "intake_capacity": 60
+        },
+        {
+          "course_name": "Mechanical Engineering",
+          "department_code": "ME",
+          "intake_capacity": 60
+        }
+      ]
+    },
+    "undergraduate_bca": {
+      "duration_years": 3,
+      "study_mode": "Full-Time / Regular"
+    }
+  },
+  "admissions_and_eligibility": {
+    "btech_eligibility": {
+      "educational_qualification": "Pass 10+2 examination with Physics and Mathematics as compulsory subjects along with Chemistry/Biotechnology/Technical Vocational subject.",
+      "minimum_aggregate_percentage": {
+        "general_category": 45,
+        "reserved_category": 40
+      }
+    },
+    "accepted_entrance_exams": [
+      "JEE Main",
+      "JCECE (Jharkhand Combined Entrance Competitive Examination)"
+    ],
+    "admission_quotas": {
+      "free_seats": "Allocated via state-level JCECE counseling based on merit for Jharkhand domiciliaries.",
+      "payment_seats": "Allocated via direct institutional admission or JEE Main ranks."
+    }
+  },
+  "fee_structure": {
+    "academic_year_admission": "2024",
+    "program": "B.Tech (Regular / Lateral)",
+    "currency": "INR",
+    "fee_breakdown_by_semester": [
+      {
+        "semester": 1,
+        "academic_year": "First Year",
+        "net_student_payment": 32400,
+        "development_fee": 4100,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 100,
+        "registration_admission_fee_jut": 2000,
+        "total_academic_fee": 39600
+      },
+      {
+        "semester": 2,
+        "academic_year": "First Year",
+        "net_student_payment": 32400,
+        "development_fee": 0,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 33400
+      },
+      {
+        "semester": 3,
+        "academic_year": "Second Year",
+        "net_student_payment": 32400,
+        "development_fee": 4100,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 37500
+      },
+      {
+        "semester": 4,
+        "academic_year": "Second Year",
+        "net_student_payment": 32400,
+        "development_fee": 0,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 33400
+      },
+      {
+        "semester": 5,
+        "academic_year": "Third Year",
+        "net_student_payment": 32400,
+        "development_fee": 4100,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 37500
+      },
+      {
+        "semester": 6,
+        "academic_year": "Third Year",
+        "net_student_payment": 32400,
+        "development_fee": 0,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 33400
+      },
+      {
+        "semester": 7,
+        "academic_year": "Fourth Year",
+        "net_student_payment": 32400,
+        "development_fee": 4100,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 37500
+      },
+      {
+        "semester": 8,
+        "academic_year": "Fourth Year",
+        "net_student_payment": 32400,
+        "development_fee": 0,
+        "internal_exam_fee": 1000,
+        "identity_card_fee": 0,
+        "registration_admission_fee_jut": 0,
+        "total_academic_fee": 33400
+      }
+    ],
+    "aggregates": {
+      "total_4_year_academic_fees": 285800,
+      "bca_total_3_year_fee_approx": 120000
+    },
+    "residential_hostel_fees": {
+      "hostel_admission_fee_one_time": 3000,
+      "annual_rent_without_food": 18000,
+      "mess_food_charges_monthly_approx": 3000
+    },
+    "official_payment_gateways": {
+      "bank_account_details": {
+        "bank_name": "BANK OF BARODA",
+        "branch_name": "GEN-NEXT, SALTLAKE, KOLKATA",
+        "account_name": "DUMKA ENGINEERING COLLEGE",
+        "account_number": "32210200000212",
+        "account_type": "Current",
+        "ifsc_code": "BARB0GENSAL",
+        "micr_code": "700012073"
+      },
+      "upi_merchant_details": {
+        "merchant_name": "DUMKA ENGINEERING COLLEGE",
+        "virtual_payment_address_vpa": "dumka95301@barodampay",
+        "supported_apps": [
+          "BHIM",
+          "Baroda Pay",
+          "Paytm",
+          "PhonePe",
+          "Google Pay",
+          "BharatPe"
+        ]
+      }
+    },
+    "scholarships_and_waivers": [
+      {
+        "name": "E-Kalyan Scholarship",
+        "provider": "Government of Jharkhand",
+        "eligibility": "Jharkhand domiciled SC, ST, and OBC students",
+        "benefit": "Reimbursement of tuition fees (up to ₹30,000/yr for Free Seats and ₹60,000+/yr for Payment Seats)"
+      },
+      {
+        "name": "Tuition Fee Waiver Scheme (TFW)",
+        "provider": "AICTE",
+        "eligibility": "Economically Weaker Sections (Family income < ₹8 Lakhs/annum)",
+        "benefit": "100% waiver on tuition fees for 5% supernumerary seats"
+      }
+    ]
+  },
+  "campus_infrastructure": {
+    "teqip_iii_integration": true,
+    "laboratories": {
+      "total_count": ">40 AICTE-standard labs",
+      "key_labs": [
+        "Language Lab",
+        "Solid State Lab",
+        "MATLAB Network Lab",
+        "Operating System Lab",
+        "Analog Electronics Lab",
+        "Electric Drives Lab",
+        "Microwave Engineering Lab",
+        "Concrete & Surveying Lab",
+        "Material Testing Lab",
+        "Computer-Aided Manufacturing (CAM) Lab"
+      ]
+    },
+    "library": {
+      "total_volumes": 22600,
+      "nptel_local_chapter": {
+        "active": true,
+        "role": "Examination and mentoring center for Eastern India",
+        "registered_mentors": 19,
+        "resources": "Local network server hosting IIT/IISc video lectures"
+      },
+      "digital_library": "24/7 access to Swayam Prabha telecasts and e-repositories"
+    },
+    "hostels": {
+      "boys_hostel": {
+        "capacity": 300,
+        "rooms": 100,
+        "occupancy_per_room": 3
+      },
+      "girls_hostel": {
+        "capacity": 150,
+        "rooms": 50,
+        "occupancy_per_room": 3
+      },
+      "amenities": [
+        "24/7 Wi-Fi",
+        "Mess",
+        "Common Room",
+        "Indoor Games",
+        "CCTV & Security"
+      ]
+    },
+    "general_amenities": [
+      "24x7 High-Speed Wi-Fi campus-wide",
+      "CCTV surveillance",
+      "Power/generator backup",
+      "Sports grounds and badminton courts",
+      "Cafeteria",
+      "Medical assistance"
+    ]
+  },
+  "placements_and_training": {
+    "assistance": "100% placement assistance via Centralized Training & Placement Cell",
+    "pre_placement_initiatives": [
+      "Aptitude classes",
+      "Soft skills training",
+      "Finishing School Programs"
+    ],
+    "placement_statistics": {
+      "median_salary_lpa": 3.75,
+      "average_salary_lpa": 4.5,
+      "highest_salary_lpa": 12.0
+    },
+    "top_recruiters": [
+      "Microsoft",
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Accenture",
+      "Cognizant",
+      "IBM",
+      "Tech Mahindra",
+      "Capgemini",
+      "Hitachi",
+      "Bosch",
+      "MEIL (Megha Engineering & Infrastructures Ltd.)",
+      "Persistent Systems"
+    ]
+  }
+}
